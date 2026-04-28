@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "planovac",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "b81db402-6a59-4613-9c49-448515ca0c89",
+			"database_name": "planovac-dp"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
